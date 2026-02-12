@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registro Médico</title>
+</head>
+<body>
+    <h1>Pacientes</h1>
+
+    <a href="/add">Agregar paciente</a>
+
+    <ul>
+        {% for p in pacientes %}
+        <li>
+            {{p.nombre}} — Edad: {{p.edad}} — {{p.diagnostico}}
+            <a href="/delete/{{p.id}}">❌</a>
+        </li>
+        {% endfor %}
+    </ul>
+
+</body>
+</html>
